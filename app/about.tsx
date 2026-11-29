@@ -25,7 +25,7 @@ export default function About() {
                 <div className="relative z-10 p-2 bg-background border border-text-secondary/10 rounded-3xl shadow-2xl overflow-hidden aspect-[4/5] w-full group transition-all duration-500 hover:shadow-[0_20px_40px_-5px_rgb(0,0,0,0.15)] dark:hover:shadow-[0_20px_40px_-5px_rgba(255,255,255,0.05)] hover:-translate-y-1">
                   <Image 
                     src="/images/hero.jpg" 
-                    alt="Ahmad Rizki Hartawan" 
+                    alt="Yuntafa Ulkhaq" 
                     fill 
                     className="object-cover transition-all duration-700 scale-100 group-hover:scale-105 grayscale group-hover:grayscale-0 hover:grayscale-0" 
                     sizes="(max-width: 1024px) 100vw, 500px"
@@ -42,7 +42,7 @@ export default function About() {
               <div className="flex flex-col">
                 <Fade>
                   <h4 className="text-lg md:text-xl font-bold text-text-primary mb-4 flex items-center border-b border-text-secondary/20 pb-4">Who Am I</h4>
-                  <p className="text-base text-text-secondary leading-relaxed font-medium">Saya Full Stack Developer yang berpengalaman dalam merancang dan mengembangkan aplikasi web menggunakan Node.js, Express.js, Laravel, React, Next.js, TypeScript, Prisma, dan MySQL. Saya terampil dalam membangun REST APIs, mengintegrasikan layanan pihak ketiga, dan sistem otomatisasi.</p>
+                  <p className="text-base text-text-secondary leading-relaxed font-medium">Saya Full Stack Developer yang berpengalaman dalam merancang dan mengembangkan aplikasi web menggunakan Node.js, Express.js, React, Vue.js, Next.js, TypeScript, dan MySQL. Saya terampil dalam membangun REST APIs, mengintegrasikan layanan pihak ketiga, dan sistem otomatisasi.</p>
                 </Fade>
               </div>
               
@@ -63,36 +63,36 @@ export default function About() {
                 <FadeLeft delay={0.1}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
                     <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Name</span>
-                    <span className="text-base font-semibold text-text-primary">Ahmad Rizki Hartawan</span>
+                    <span className="text-base font-semibold text-text-primary">Yuntafa Ulkhaq</span>
                   </div>
                 </FadeLeft>
 
                 <FadeLeft delay={0.2}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
                     <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Place of Birth</span>
-                    <span className="text-base font-semibold text-text-primary">Palembang, Indonesia</span>
+                    <span className="text-base font-semibold text-text-primary">Purwokerto, Indonesia</span>
                   </div>
                 </FadeLeft>
 
                 <FadeLeft delay={0.3}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
                     <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Phone</span>
-                    <span className="text-base font-semibold text-text-primary">+62 895-0818-8642</span>
+                    <span className="text-base font-semibold text-text-primary">+62 895-3830-69707</span>
                   </div>
                 </FadeLeft>
 
                 <FadeLeft delay={0.4}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
                     <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">GPA</span>
-                    <span className="text-base font-semibold text-text-primary">3.67</span>
+                    <span className="text-base font-semibold text-text-primary">3.74</span>
                   </div>
                 </FadeLeft>
 
                 <FadeLeft delay={0.5}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
                     <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Email</span>
-                    <a href="mailto:a.rizkihartawan04@gmail.com" className="text-base font-semibold text-text-primary hover:text-text-secondary transition-colors underline decoration-text-secondary/30 underline-offset-4">
-                      a.rizkihartawan04@gmail.com
+                    <a href="mailto:yuntafaulkhaq@gmail.com" className="text-base font-semibold text-text-primary hover:text-text-secondary transition-colors underline decoration-text-secondary/30 underline-offset-4">
+                      yuntafaulkhaq@gmail.com
                     </a>
                   </div>
                 </FadeLeft>
@@ -100,7 +100,7 @@ export default function About() {
                 <FadeLeft delay={0.6}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
                     <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Education</span>
-                    <span className="text-base font-semibold text-text-primary">Universitas Multi Data Palembang</span>
+                    <span className="text-base font-semibold text-text-primary">Universitas Amikom Purwokerto</span>
                   </div>
                 </FadeLeft>
               </div>
@@ -110,7 +110,7 @@ export default function About() {
 
         <Fade>
           <div className="mt-24 md:mt-32 pb-6 border-text-secondary/10">
-            <ScrollVelocity texts={["Hello I'm RyHar", "Fullstack Web Developer"]} velocity={velocity} className="font-black tracking-tighter text-thirdary dark:text-button-hover opacity-50" />
+            <ScrollVelocity texts={["Hello I'm Nerva", "Fullstack Web Developer"]} velocity={velocity} className="font-black tracking-tighter text-thirdary dark:text-button-hover opacity-50" />
           </div>
         </Fade>
       </section>
