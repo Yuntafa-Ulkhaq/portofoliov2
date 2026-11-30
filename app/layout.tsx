@@ -10,7 +10,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://ryhar.my.id"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://nerva-porto.vercel.app/"),
   title: {
     default: "Nerva | Portfolio",
     template: "%s | Nerva Portfolio",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     siteName: "Nerva Portfolio",
     images: [
       {
-        url: "/images/hero.jpg",
+        url: "/images/nervawhite.svg",
         width: 1200,
         height: 630,
         alt: "Nerva Portfolio",
@@ -39,13 +39,13 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Nerva | Portfolio",
     description: "Personal portfolio of Nerva. Software Developer specializing in Next.js, Node.js, and modern web development.",
-    images: ["/images/hero.jpg"],
+    images: ["/images/nervawhite.svg"],
     creator: "@Nerva",
   },
   icons: {
-    icon: "/images/hero.jpg",
-    shortcut: "/images/hero.jpg",
-    apple: "/images/hero.jpg",
+    icon: "/images/nervawhite.svg",
+    shortcut: "/images/nervawhite.svg",
+    apple: "/images/nervawhite.svg",
   },
   alternates: {
     canonical: "/",

@@ -216,7 +216,7 @@ export default function Contact() {
                   </div>
                   <div className="hidden sm:block">
                     <h4 className="text-lg font-bold text-text-primary">GitHub</h4>
-                    <p className="text-sm font-medium text-text-secondary">Nerva</p>
+                    <p className="text-sm font-medium text-text-secondary">Yuntafa Ulkhaq</p>
                   </div>
                 </div>
                 <svg className="hidden sm:block w-5 h-5 text-text-secondary group-hover:text-text-primary group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>

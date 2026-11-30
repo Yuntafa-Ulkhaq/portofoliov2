@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server"
 import { getSessionMessages, clearSessionMessages } from "@/lib/db"
 import crypto from "crypto"
 
-const COOKIE_NAME = "ryhar_chat_session"
+const COOKIE_NAME = "nerva_chat_session"
 
 export async function GET(req: NextRequest) {
   try {

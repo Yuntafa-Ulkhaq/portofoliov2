@@ -44,10 +44,8 @@ Gunakan panduan informasi berikut tentang nerva untuk menjawab pertanyaan:
    - MSIB Studi Independen Dicoding Bangkit Academy (2023) : Membuat dan mengembangkan REST API untuk aplikasi mobile FED.
 
 4. **Proyek Utama**:
-   - JadibotWA (jadibotwa.xyz) - Platform automasi WhatsApp tanpa kode.
-   - RyHar Panel (ryhar-panel.my.id) - Landing page & platform manajemen layanan hosting.
-   - RyHar Portfolio (ryhar.my.id) - Website portofolio pribadi.
-   - RyHar REST API (dash.ryhar.my.id) - REST API skalabel dengan autentikasi JWT dan integrasi database.
+   - Caraka Roastery Website (caraka-roastery.vercel.app) - E-commerce website untuk bisnis kopi, menampilkan produk, dan integrasi pembayaran.
+   - Fertilize Egg Detection - FED [REST API] (https://github.com/Yuntafa-Ulkhaq/Bangkit-CC) - REST API untuk mendeteksi telur fertil.
 
 Aturan Penting:
 - Jawab langsung ke intinya, jangan menambahkan informasi palsu atau yang tidak ada di profil ini.
@@ -187,25 +185,30 @@ export async function POST(req: NextRequest) {
       createdAt: Date.now(),
     })
 
-    // 5. Cek konfigurasi environment
-    const apiKey = process.env.ROUTER_APIKEY
-    const baseURL = process.env.ROUTER_BASE_URL
 
-    if (!apiKey || !baseURL) {
-      console.error("ROUTER_APIKEY or ROUTER_BASE_URL is missing in environment variables")
-      return NextResponse.json({ success: false, message: "Konfigurasi API AI tidak ditemukan." }, { status: 500 })
-    }
+  // 5. Cek konfigurasi environment
+const apiKey = process.env.OPENAI_API_KEY
 
-    const openai = new OpenAI({
-      apiKey,
-      baseURL,
-    })
+if (!apiKey) {
+  console.error("OPENAI_API_KEY is missing")
+  return NextResponse.json(
+    {
+      success: false,
+      message: "OPENAI_API_KEY belum dikonfigurasi."
+    },
+    { status: 500 }
+  )
+}
+
+const openai = new OpenAI({
+  apiKey,
+})
 
     // 6. Susun pesan dengan authoritative server-side system prompt & riwayat dari SQLite
     const messages: OpenAI.ChatCompletionMessageParam[] = [{ role: "system", content: SYSTEM_PROMPT }, ...historyFromDb, { role: "user", content: trimmedText }]
 
     const completion = await openai.chat.completions.create({
-      model: "nerva-gemini",
+      model: "gpt-6.2-sol",
       messages,
       temperature: 0.7,
       top_p: 0.7,
