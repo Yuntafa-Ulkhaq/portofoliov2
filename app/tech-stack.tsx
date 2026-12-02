@@ -77,6 +77,7 @@ const techCategories = [
       { name: "MySQL", svg: "./icons/mysql.svg" },
       { name: "PostgreSQL", svg: "./icons/postgresql.svg" },
       { name: "MongoDB", svg: "./icons/mongodb.svg" },
+      { name: "Firebase", svg: "./icons/firebase.svg" },
     ],
   },
   {
@@ -87,6 +88,7 @@ const techCategories = [
       { name: "GitHub", svg: "./icons/github.svg" },
       { name: "Docker", svg: "./icons/docker.svg" },
       { name: "Postman", svg: "./icons/postman.svg" },
+      { name: "GCP", svg: "./icons/gcp.svg" },
     ],
   },
 ]
